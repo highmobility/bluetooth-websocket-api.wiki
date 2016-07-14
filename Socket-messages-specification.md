@@ -4,7 +4,7 @@
 |Attribute|Value|Example|
 |:--|:--|:--|
 |event|"request_device"|"request_device"|
-|payload|filters array|[{<br>services: ["D312506B-72EF-4BE1-B59C-C6B1D6A266B4", "ED3E498F-C889-45CE-8B14-A97AEEEBE006"],<br>name: "Lamp",namePrefix: "Lamp"<br>}]|
+|payload|filters array|[{<br>services: ["D312506B-72EF-4BE1-B59C-C6B1D6A266B4", "ED3E498F-C889-45CE-8B14-A97AEEEBE006"],<br>name: "Lamp",<br>namePrefix: "Lamp"<br>}]|
 
 ## Device Found
 **Message Direction**: Sent from JavaScript Client to Server
@@ -45,14 +45,6 @@
 |:--|:--|:--|
 |event|"service_found"|"service_found"|
 |payload|service|{<br>device_id: "96z6dsg1512w1123123",<br>service_uuid: "D312506B-72EF-4BE1-B59C-C6B1D6A266B4"<br>}|
-
-## Discover Characteristic
-**Message Direction**: Sent from Server to JavaScript Client
-
-|Attribute|Value|Example|
-|:--|:--|:--|
-|event|"discover_characteristic"|"discover_characteristic"|
-|payload|characteristic|{<br>device_id: "96z6dsg1512w1123123",<br>service_uuid: "D312506B-72EF-4BE1-B59C-C6B1D6A266B4",<br>characteristic_uuid: "713D0103-503E-4C75-BA94-3148F18D941E"<br>}|
 
 ## Discover Characteristic
 **Message Direction**: Sent from Server to JavaScript Client
