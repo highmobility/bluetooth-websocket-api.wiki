@@ -4,7 +4,7 @@
 |Attribute|Value|Example|
 |:--|:--|:--|
 |event|"request_device"|"request_device"|
-|payload|filters array|[{<br>services: ["D312506B-72EF-4BE1-B59C-C6B1D6A266B4", "ED3E498F-C889-45CE-8B14-A97AEEEBE006"],<br>name: "Lamp",<br>namePrefix: "Lamp"<br>}]|
+|payload|filters array|{<br>filters:<br>{services: ["D312506B-72EF-4BE1-B59C-C6B1D6A266B4", "ED3E498F-C889-45CE-8B14-A97AEEEBE006"]},<br>{name: "Lamp"},<br>{namePrefix: "Lamp"}<br>}|
 
 ## Device Found
 **Message Direction**: Sent from JavaScript Client to Server
